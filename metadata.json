@@ -1,0 +1,8 @@
+{
+  "name": "Apni Estate",
+  "description": "India's first AI-powered unified construction ERP platform and marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

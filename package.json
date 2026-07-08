@@ -1,0 +1,16 @@
+{
+  "name": "apni-estate",
+  "version": "1.0.0",
+  "description": "Apni Estate - Enterprise-Grade AI Construction ERP & Marketplace",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "echo 'No build step required'",
+    "lint": "echo 'No lint step required'",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
